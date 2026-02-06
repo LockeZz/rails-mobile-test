@@ -24,27 +24,27 @@
       <% end %>
     </tbody>
     </table>
-    <button onclick="setAlarm()">设置闹钟</button>
+    <button onclick="setAlarm()">Alarm clock</button>
 
     <script>
-    import { LocalNotifications } from '@capacitor/local-notifications';
+      import { LocalNotifications } from '@capacitor/local-notifications';
 
-    async function setAlarm() {
-      await LocalNotifications.requestPermissions();
+      async function setAlarm() {
+        await LocalNotifications.requestPermissions();
 
-      const triggerTime = new Date();
-      triggerTime.setMinutes(triggerTime.getMinutes() + 0); // 1 分钟后响
+        const triggerTime = new Date();
+        triggerTime.setMinutes(triggerTime.getMinutes() + 0);
 
-      await LocalNotifications.schedule({
-        notifications: [
-          {
-            title: '闹钟',
-            body: '时间到了！',
-            id: 1,
-            schedule: { at: triggerTime },
-          }
-        ]
-      });
-    }
+        await LocalNotifications.schedule({
+          notifications: [
+            {
+              title: '闹钟',
+              body: '时间到了！',
+              id: 1,
+              schedule: { at: triggerTime },
+            }
+          ]
+        });
+      }
     </script>
 </div>
