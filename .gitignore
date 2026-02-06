@@ -36,3 +36,5 @@
 /*.pem
 
 /.kamal/secrets
+/node_modules
+/android
