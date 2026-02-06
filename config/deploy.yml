@@ -1,8 +1,8 @@
 # Name of your application. Used to uniquely configure containers.
-service: mobile_test
+service: mobile_test2
 
 # Name of the container image (use your-user/app-name on external registries).
-image: mobiletestact-h0c9dkguh8epgtgu.azurecr.io/mobile_test
+image: mobiletestact-h0c9dkguh8epgtgu.azurecr.io/mobile_test2
 
 # Deploy to these servers.
 servers:
@@ -93,7 +93,7 @@ builder:
 # Use a different ssh user than root
 ssh:
   user: azureuser
-  keys: ["rails/mobile-test_key.pem"]
+  keys: ["rails/mobile-test2_key.pem"]
 
 # Use accessory services (secrets come from .kamal/secrets).
 # accessories:
