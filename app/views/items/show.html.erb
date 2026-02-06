@@ -1,10 +1,21 @@
-<p style="color: green"><%= notice %></p>
+<div class="container">
+  <h1>Item Details</h1>
 
-<%= render @item %>
+  <p>
+    <strong>Name:</strong>
+    <%= @item.name %>
+  </p>
 
-<div>
-  <%= link_to "Edit this item", edit_item_path(@item) %> |
-  <%= link_to "Back to items", items_path %>
+  <p>
+    <strong>Description:</strong>
+    <%= @item.description %>
+  </p>
 
-  <%= button_to "Destroy this item", @item, method: :delete %>
+  <div class="container">
+    <div class="button-group">
+      <%= link_to 'Back', items_path, class: "button" %>
+      <%= link_to 'Edit', edit_item_path(@item), class: "button" %>
+      <%= button_to 'Destroy', item_path(@item), method: :delete, data: { confirm: 'Are you sure?' }, class: "button" %>
+    </div>
+  </div>
 </div>
